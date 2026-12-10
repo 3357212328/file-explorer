@@ -1,0 +1,5 @@
+[source.crates-io]
+replace-with = 'rsproxy2'
+
+[source.rsproxy2]
+registry = "sparse+https://rsproxy.cn/index/"
